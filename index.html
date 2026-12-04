@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.main_box{
+height: 500px;
+width: 100%;
+background-color: aqua;
+}
+a{
+text-decoration: none;
+ font-size: 25px; 
+ color: white;  
+}
+.a{
+background-color: black;
+height: 100px;
+width: 97%;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+list-style-type: none;
+}
+.b{
+position: absolute;
+list-style-type: none;
+display: none;
+background-color: black;
+
+}
+.c{
+position: absolute;
+left: 110px;
+list-style-type: none;
+display: none;
+background-color: black;
+}
+.d{
+position: absolute;
+left: 100px;
+width: 150px;
+list-style-type: none;
+display: none;
+background-color: black;
+padding: 0;
+text-align: center;
+}
+.e a{
+    color: black;
+    height: 100px;
+    
+}
+.e{
+background-color: white;
+
+}
+.hover1:hover .b{
+    display: block;
+}
+.hover2:hover .c{
+    display: block;
+}
+.hover3:hover .d{
+display: block;
+
+}
+    </style>
+</head>
+
+<body>
+    <div class="main_box">
+        <ol class="a">
+            <li><a href="">Home</a></li>
+            <li><a href="">Wordpress</a></li>
+            <li class="hover1"><a href="">Wed design</a>
+                <ul class="b">
+                    <li><a href="">Resource</a></li>
+                    <li><a href="">Links</a></li>
+                    <li class="hover2"><a href="">Tutorial+</a>
+                        <ul class="c">
+                            <li><a href="">Html/css</a></li>
+                            <li><a href="">JQuery</a></li>
+                            <li class="hover3"><a href="">Others</a>
+                            <ul class="d">
+                                <li><a href="">Stuff</a></li>
+                                <li><a href="">Things</a></li>
+                                <li class="e"><a href="">Other stuff</a></li>
+                            </ul>
+                            
+                            
+                            </li>
+
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li><a href="">inspiration</a></li>
+            <li><a href="">contect</a></li>
+            <li><a href="">about</a></li>
+        </ol>
+    </div>
+</body>
+
+</html>
